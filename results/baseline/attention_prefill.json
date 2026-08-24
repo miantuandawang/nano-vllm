@@ -1,0 +1,26 @@
+{
+  "metadata": {
+    "git_commit": "aa3af220d12f6f9096378dd73ad4a7a3a37ca163",
+    "model": "/home/zhj/huggingface/Qwen3-0.6B",
+    "model_type": "qwen3",
+    "dtype": "torch.float16",
+    "torch": "2.13.0+cu130",
+    "torch_cuda": "13.0",
+    "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+    "compute_capability": "12.0"
+  },
+  "results": [
+    {
+      "phase": "prefill",
+      "batch_size": 1,
+      "seq_len": 2048,
+      "total_query_tokens": 2048,
+      "tokens_per_second": 3323466.840282698,
+      "p50_ms": 0.6162239909172058,
+      "p95_ms": 0.6192319989204407,
+      "min_ms": 0.6141120195388794,
+      "max_ms": 0.8037760257720947,
+      "mean_ms": 0.620495041012764
+    }
+  ]
+}

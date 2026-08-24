@@ -1,0 +1,6 @@
+===== RUN 1 =====
+Total: 133966tok, Time: 72.61s, Throughput: 1845.08tok/s
+===== RUN 2 =====
+Total: 133966tok, Time: 72.56s, Throughput: 1846.30tok/s
+===== RUN 3 =====
+Total: 133966tok, Time: 72.03s, Throughput: 1859.95tok/s

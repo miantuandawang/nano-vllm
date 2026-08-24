@@ -1,0 +1,44 @@
+{
+  "metadata": {
+    "git_commit": "aa3af220d12f6f9096378dd73ad4a7a3a37ca163",
+    "model": "/home/zhj/huggingface/Qwen3-0.6B",
+    "model_type": "qwen3",
+    "dtype": "torch.bfloat16",
+    "torch": "2.13.0+cu130",
+    "torch_cuda": "13.0",
+    "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+    "compute_capability": "12.0"
+  },
+  "results": [
+    {
+      "workload": "prefill_heavy",
+      "num_requests": 8,
+      "prompt_tokens": 16384,
+      "output_tokens": 256,
+      "elapsed_s": 1.0141119239851832,
+      "output_tokens_per_second": 252.437619502579,
+      "requests_per_second": 7.888675609455594,
+      "peak_allocated_memory_mb": 6150.28076171875
+    },
+    {
+      "workload": "decode_heavy",
+      "num_requests": 32,
+      "prompt_tokens": 4096,
+      "output_tokens": 8192,
+      "elapsed_s": 2.248964317026548,
+      "output_tokens_per_second": 3642.5655747313026,
+      "requests_per_second": 14.22877177629415,
+      "peak_allocated_memory_mb": 5814.04638671875
+    },
+    {
+      "workload": "mixed",
+      "num_requests": 32,
+      "prompt_tokens": 20506,
+      "output_tokens": 4955,
+      "elapsed_s": 3.2228641510009766,
+      "output_tokens_per_second": 1537.4523305492248,
+      "requests_per_second": 9.929056423324964,
+      "peak_allocated_memory_mb": 6128.23095703125
+    }
+  ]
+}
