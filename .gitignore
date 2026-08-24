@@ -193,3 +193,14 @@ cython_debug/
 #  refer to https://docs.cursor.com/context/ignore-files
 .cursorignore
 .cursorindexingignore
+
+
+
+.venv/
+__pycache__/
+*.pyc
+
+*.nsys-rep
+*.sqlite
+
+.triton/
